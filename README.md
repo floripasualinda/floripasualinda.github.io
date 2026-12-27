@@ -4,11 +4,13 @@ Every point where IMA-SC (the state environment agency of Santa Catarina, Brazil
 
 Page: [floripasualinda.github.io](https://floripasualinda.github.io/) · Map: [English](https://floripasualinda.com.br/en/water-quality/map/), [Português](https://floripasualinda.com.br/balneabilidade/mapa/), [Español](https://floripasualinda.com.br/es/balneabilidad/mapa/)
 
-| File | What it holds |
+| Source | What it holds |
 |---|---|
-| [data/water-points.csv](data/water-points.csv), [.json](data/water-points.json) | one row per sampling point: number, beach, location, latitude, longitude, status (fit, unfit), sample date, report number and date, valid_until, page |
+| [Live JSON](https://floripasualinda.com.br/wp-json/fsl/v1/water-map) | the current status of every point; a result that is too old is withdrawn there |
+| [data/points.csv](data/points.csv) | every sampling point: number, beach, location, latitude, longitude, page |
+| [data/reports/](data/reports) | one CSV per IMA-SC report, named by its date: what that report found (fit, unfit), the sample date and the last day it counted as current |
 | [data/places.csv](data/places.csv) | every beach, trail, waterfall, neighborhood and event page of the guide, by language |
 
-The files are updated when a new report comes out (weekly in summer, monthly in the low season); the git history keeps the earlier versions. After `valid_until` a result is no longer current and the status is removed.
+A file in `data/reports/` is a dated record, not the water today: for that, use the live JSON or the map.
 
 Using the data? Please credit IMA-SC for the results and link to [floripasualinda.com.br](https://floripasualinda.com.br/) for the compilation. Official source: [balneabilidade.ima.sc.gov.br](https://balneabilidade.ima.sc.gov.br/).
