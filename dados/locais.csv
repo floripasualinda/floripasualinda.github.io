@@ -1,47 +1,4 @@
-language,type,region,name,url
-en,Beaches,North of the Island,Brava Beach,https://floripasualinda.com.br/en/beaches/brava/
-en,Beaches,North of the Island,Cachoeira do Bom Jesus,https://floripasualinda.com.br/en/beaches/cachoeira-do-bom-jesus/
-en,Beaches,North of the Island,Canasvieiras Beach,https://floripasualinda.com.br/en/beaches/canasvieiras/
-en,Beaches,North of the Island,Daniela Beach,https://floripasualinda.com.br/en/beaches/daniela/
-en,Beaches,North of the Island,Ingleses Beach,https://floripasualinda.com.br/en/beaches/ingleses/
-en,Beaches,North of the Island,Jurerê Internacional Beach,https://floripasualinda.com.br/en/beaches/jurere-internacional/
-en,Beaches,North of the Island,Jurerê Tradicional,https://floripasualinda.com.br/en/beaches/jurere-tradicional/
-en,Beaches,North of the Island,Lagoinha Beach,https://floripasualinda.com.br/en/beaches/lagoinha-do-norte/
-en,Beaches,North of the Island,Ponta das Canas Beach,https://floripasualinda.com.br/en/beaches/ponta-das-canas/
-en,Beaches,North of the Island,Praia do Forte,https://floripasualinda.com.br/en/beaches/praia-do-forte/
-en,Beaches,North of the Island,Sambaqui,https://floripasualinda.com.br/en/beaches/sambaqui/
-en,Beaches,North of the Island,Santinho Beach,https://floripasualinda.com.br/en/beaches/santinho/
-en,Beaches,East of the Island,Barra da Lagoa Beach,https://floripasualinda.com.br/en/beaches/barra-da-lagoa/
-en,Beaches,East of the Island,Galheta Beach,https://floripasualinda.com.br/en/beaches/galheta/
-en,Beaches,East of the Island,Joaquina Beach,https://floripasualinda.com.br/en/beaches/joaquina/
-en,Beaches,East of the Island,Mole Beach,https://floripasualinda.com.br/en/beaches/mole/
-en,Beaches,South of the Island,Armação Beach,https://floripasualinda.com.br/en/beaches/armacao/
-en,Beaches,South of the Island,Campeche Beach,https://floripasualinda.com.br/en/beaches/campeche/
-en,Beaches,South of the Island,Lagoinha do Leste Beach,https://floripasualinda.com.br/en/beaches/lagoinha-do-leste/
-en,Beaches,South of the Island,Matadeiro Beach,https://floripasualinda.com.br/en/beaches/matadeiro/
-en,Beaches,South of the Island,Morro das Pedras Beach,https://floripasualinda.com.br/en/beaches/morro-das-pedras/
-en,Beaches,South of the Island,Naufragados Beach,https://floripasualinda.com.br/en/beaches/naufragados/
-en,Beaches,South of the Island,Pântano do Sul Beach,https://floripasualinda.com.br/en/beaches/pantano-do-sul/
-en,Beaches,South of the Island,Solidão Beach,https://floripasualinda.com.br/en/beaches/solidao/
-en,Beaches,South of the Island,Tapera Beach,https://floripasualinda.com.br/en/beaches/tapera/
-en,Beaches,West of the Island,Santo Antônio de Lisboa Beach,https://floripasualinda.com.br/en/beaches/santo-antonio-de-lisboa/
-en,Trails,,Boa Vista Trail,https://floripasualinda.com.br/en/trails/boa-vista/
-en,Trails,,Caminho do Rei Trail,https://floripasualinda.com.br/en/trails/caminho-do-rei/
-en,Trails,,Costa da Lagoa Trail,https://floripasualinda.com.br/en/trails/costa-da-lagoa/
-en,Trails,,Morro do Rapa Trail,https://floripasualinda.com.br/en/trails/morro-do-rapa/
-en,Trails,,Natural Pools Trail,https://floripasualinda.com.br/en/trails/natural-pools/
-en,Trails,,Ratones to Costa da Lagoa Trail,https://floripasualinda.com.br/en/trails/ratones-to-costa-da-lagoa/
-en,Trails,,Rio Vermelho Nature Trail,https://floripasualinda.com.br/en/trails/rio-vermelho/
-en,Trails,,Saquinho Trail,https://floripasualinda.com.br/en/trails/saquinho/
-en,Waterfalls,,Gurita Waterfall,https://floripasualinda.com.br/en/waterfalls/gurita/
-en,Waterfalls,,Poção Waterfall,https://floripasualinda.com.br/en/waterfalls/pocao/
-en,Neighborhoods,,Lagoa da Conceição,https://floripasualinda.com.br/en/neighborhoods/lagoa-da-conceicao/
-en,Neighborhoods,,Ribeirão da Ilha,https://floripasualinda.com.br/en/neighborhoods/ribeirao-da-ilha/
-en,Neighborhoods,,Santo Antônio de Lisboa,https://floripasualinda.com.br/en/neighborhoods/santo-antonio-de-lisboa/
-en,Other places,,Campeche Island,https://floripasualinda.com.br/en/beaches/campeche-island/
-en,Events,,"New Year's Eve 2027 in Florianópolis: shows, fireworks, transport",https://floripasualinda.com.br/en/events/new-years-eve-florianopolis/
-en,Events,,"Volta à Praça XV 2027: samba rehearsals, 5 to 9 January",https://floripasualinda.com.br/en/events/volta-a-praca-xv/
-en,Plan your trip,,Blue Flag beaches in Florianópolis: 2026/27 season,https://floripasualinda.com.br/en/blue-flag/
+idioma,tipo,regiao,nome,endereco
 pt-BR,Praias,Norte da Ilha,Cachoeira do Bom Jesus,https://floripasualinda.com.br/praias/cachoeira-do-bom-jesus/
 pt-BR,Praias,Norte da Ilha,Jurerê Tradicional,https://floripasualinda.com.br/praias/jurere-tradicional/
 pt-BR,Praias,Norte da Ilha,Praia Brava,https://floripasualinda.com.br/praias/brava/
@@ -131,3 +88,46 @@ es-AR,Planificá tu viaje,,"Florianópolis para argentinos: ruta, documentos y p
 es-AR,Planificá tu viaje,,"Florianópolis para chilenos: cédula, vuelos y playas",https://floripasualinda.com.br/es/florianopolis-para-chilenos/
 es-AR,Planificá tu viaje,,"Florianópolis para uruguayos: ruta, cédula y playas",https://floripasualinda.com.br/es/florianopolis-para-uruguayos/
 es-AR,Planificá tu viaje,,Playas con Bandera Azul en Florianópolis: temporada 2026/27,https://floripasualinda.com.br/es/bandera-azul/
+en,Beaches,North of the Island,Brava Beach,https://floripasualinda.com.br/en/beaches/brava/
+en,Beaches,North of the Island,Cachoeira do Bom Jesus,https://floripasualinda.com.br/en/beaches/cachoeira-do-bom-jesus/
+en,Beaches,North of the Island,Canasvieiras Beach,https://floripasualinda.com.br/en/beaches/canasvieiras/
+en,Beaches,North of the Island,Daniela Beach,https://floripasualinda.com.br/en/beaches/daniela/
+en,Beaches,North of the Island,Ingleses Beach,https://floripasualinda.com.br/en/beaches/ingleses/
+en,Beaches,North of the Island,Jurerê Internacional Beach,https://floripasualinda.com.br/en/beaches/jurere-internacional/
+en,Beaches,North of the Island,Jurerê Tradicional,https://floripasualinda.com.br/en/beaches/jurere-tradicional/
+en,Beaches,North of the Island,Lagoinha Beach,https://floripasualinda.com.br/en/beaches/lagoinha-do-norte/
+en,Beaches,North of the Island,Ponta das Canas Beach,https://floripasualinda.com.br/en/beaches/ponta-das-canas/
+en,Beaches,North of the Island,Praia do Forte,https://floripasualinda.com.br/en/beaches/praia-do-forte/
+en,Beaches,North of the Island,Sambaqui,https://floripasualinda.com.br/en/beaches/sambaqui/
+en,Beaches,North of the Island,Santinho Beach,https://floripasualinda.com.br/en/beaches/santinho/
+en,Beaches,East of the Island,Barra da Lagoa Beach,https://floripasualinda.com.br/en/beaches/barra-da-lagoa/
+en,Beaches,East of the Island,Galheta Beach,https://floripasualinda.com.br/en/beaches/galheta/
+en,Beaches,East of the Island,Joaquina Beach,https://floripasualinda.com.br/en/beaches/joaquina/
+en,Beaches,East of the Island,Mole Beach,https://floripasualinda.com.br/en/beaches/mole/
+en,Beaches,South of the Island,Armação Beach,https://floripasualinda.com.br/en/beaches/armacao/
+en,Beaches,South of the Island,Campeche Beach,https://floripasualinda.com.br/en/beaches/campeche/
+en,Beaches,South of the Island,Lagoinha do Leste Beach,https://floripasualinda.com.br/en/beaches/lagoinha-do-leste/
+en,Beaches,South of the Island,Matadeiro Beach,https://floripasualinda.com.br/en/beaches/matadeiro/
+en,Beaches,South of the Island,Morro das Pedras Beach,https://floripasualinda.com.br/en/beaches/morro-das-pedras/
+en,Beaches,South of the Island,Naufragados Beach,https://floripasualinda.com.br/en/beaches/naufragados/
+en,Beaches,South of the Island,Pântano do Sul Beach,https://floripasualinda.com.br/en/beaches/pantano-do-sul/
+en,Beaches,South of the Island,Solidão Beach,https://floripasualinda.com.br/en/beaches/solidao/
+en,Beaches,South of the Island,Tapera Beach,https://floripasualinda.com.br/en/beaches/tapera/
+en,Beaches,West of the Island,Santo Antônio de Lisboa Beach,https://floripasualinda.com.br/en/beaches/santo-antonio-de-lisboa/
+en,Trails,,Boa Vista Trail,https://floripasualinda.com.br/en/trails/boa-vista/
+en,Trails,,Caminho do Rei Trail,https://floripasualinda.com.br/en/trails/caminho-do-rei/
+en,Trails,,Costa da Lagoa Trail,https://floripasualinda.com.br/en/trails/costa-da-lagoa/
+en,Trails,,Morro do Rapa Trail,https://floripasualinda.com.br/en/trails/morro-do-rapa/
+en,Trails,,Natural Pools Trail,https://floripasualinda.com.br/en/trails/natural-pools/
+en,Trails,,Ratones to Costa da Lagoa Trail,https://floripasualinda.com.br/en/trails/ratones-to-costa-da-lagoa/
+en,Trails,,Rio Vermelho Nature Trail,https://floripasualinda.com.br/en/trails/rio-vermelho/
+en,Trails,,Saquinho Trail,https://floripasualinda.com.br/en/trails/saquinho/
+en,Waterfalls,,Gurita Waterfall,https://floripasualinda.com.br/en/waterfalls/gurita/
+en,Waterfalls,,Poção Waterfall,https://floripasualinda.com.br/en/waterfalls/pocao/
+en,Neighborhoods,,Lagoa da Conceição,https://floripasualinda.com.br/en/neighborhoods/lagoa-da-conceicao/
+en,Neighborhoods,,Ribeirão da Ilha,https://floripasualinda.com.br/en/neighborhoods/ribeirao-da-ilha/
+en,Neighborhoods,,Santo Antônio de Lisboa,https://floripasualinda.com.br/en/neighborhoods/santo-antonio-de-lisboa/
+en,Other places,,Campeche Island,https://floripasualinda.com.br/en/beaches/campeche-island/
+en,Events,,"New Year's Eve 2027 in Florianópolis: shows, fireworks, transport",https://floripasualinda.com.br/en/events/new-years-eve-florianopolis/
+en,Events,,"Volta à Praça XV 2027: samba rehearsals, 5 to 9 January",https://floripasualinda.com.br/en/events/volta-a-praca-xv/
+en,Plan your trip,,Blue Flag beaches in Florianópolis: 2026/27 season,https://floripasualinda.com.br/en/blue-flag/

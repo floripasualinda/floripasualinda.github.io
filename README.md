@@ -1,16 +1,16 @@
-# Florianópolis beach water quality, as open data
+# Balneabilidade de Florianópolis, em dados abertos
 
-Every point where IMA-SC (the state environment agency of Santa Catarina, Brazil) tests the water in Florianópolis, with coordinates and the result of the latest report. Compiled by [Floripa Sua Linda](https://floripasualinda.com.br/), the local guide to Florianópolis in Portuguese, Spanish and English.
+Todos os pontos em que o IMA-SC (Instituto do Meio Ambiente de Santa Catarina) analisa a água em Florianópolis, com as coordenadas e o resultado de cada relatório. Compilado pelo [Floripa Sua Linda](https://floripasualinda.com.br/), o guia local de Florianópolis em português, espanhol e inglês.
 
-Page: [floripasualinda.github.io](https://floripasualinda.github.io/) · Map: [English](https://floripasualinda.com.br/en/water-quality/map/), [Português](https://floripasualinda.com.br/balneabilidade/mapa/), [Español](https://floripasualinda.com.br/es/balneabilidad/mapa/)
+Página: [floripasualinda.github.io](https://floripasualinda.github.io/) · Mapa: [português](https://floripasualinda.com.br/balneabilidade/mapa/), [español](https://floripasualinda.com.br/es/balneabilidad/mapa/), [English](https://floripasualinda.com.br/en/water-quality/map/)
 
-| Source | What it holds |
+| Fonte | O que tem |
 |---|---|
-| [Live JSON](https://floripasualinda.com.br/wp-json/fsl/v1/water-map) | the current status of every point; a result that is too old is withdrawn there |
-| [data/points.csv](data/points.csv) | every sampling point: number, beach, location, latitude, longitude, page |
-| [data/reports/](data/reports) | one CSV per IMA-SC report, named by its date: what that report found (fit, unfit), the sample date and the last day it counted as current |
-| [data/places.csv](data/places.csv) | every beach, trail, waterfall, neighborhood and event page of the guide, by language |
+| [JSON ao vivo](https://floripasualinda.com.br/wp-json/fsl/v1/water-map) | o status atual de cada ponto; um resultado velho demais é retirado |
+| [dados/pontos.csv](dados/pontos.csv) | cada ponto de coleta: número, praia, local, latitude, longitude, página |
+| [dados/relatorios/](dados/relatorios) | um CSV por relatório do IMA-SC, com a data no nome: o que o relatório encontrou (própria, imprópria), a data da coleta e o último dia em que o resultado valeu |
+| [dados/locais.csv](dados/locais.csv) | cada praia, trilha, cachoeira, bairro e evento do guia, por idioma |
 
-A file in `data/reports/` is a dated record, not the water today: for that, use the live JSON or the map.
+Um arquivo em `dados/relatorios/` é um registro com data, não a água de hoje: para isso, use o JSON ao vivo ou o mapa.
 
-Using the data? Please credit IMA-SC for the results and link to [floripasualinda.com.br](https://floripasualinda.com.br/) for the compilation. Official source: [balneabilidade.ima.sc.gov.br](https://balneabilidade.ima.sc.gov.br/).
+Vai usar os dados? Cite o IMA-SC pelos resultados e coloque um link para [floripasualinda.com.br](https://floripasualinda.com.br/) pela compilação. Fonte oficial: [balneabilidade.ima.sc.gov.br](https://balneabilidade.ima.sc.gov.br/).
